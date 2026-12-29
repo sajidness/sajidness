@@ -1,9 +1,10 @@
 ### Hi, I'm Sajid 👋
 
-Intermediate Python developer building CLI tools, APIs, and automation scripts.
+Aspiring AI/ML Engineer & Researcher (HSC '24), currently strengthening my Python foundation and building toward machine learning projects.
 
-- 🔭 Currently learning: FastAPI, pytest, async Python, SQLAlchemy
-- 🛠️ Core stack: Python 3.x, Git, Docker
+- 🔭 Currently learning: Intermediate Python, NumPy, Pandas, and core Math for ML
+- 🎯 Goal: AI/ML Engineering & Research
+- 🛠️ Core stack: Python 3.x, Git
 
 ### Featured Projects
-- *Coming soon — currently organizing and pushing my Python projects.*
+- *Coming soon — currently organizing and pushing my Python & ML learning projects.*
