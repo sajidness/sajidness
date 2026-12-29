@@ -1,6 +1,6 @@
 ### Hi, I'm Sajid 👋
 
-Aspiring AI/ML Engineer & Researcher (HSC '24), currently strengthening my Python foundation and building toward machine learning projects.
+Aspiring AI/ML Engineer & Researcher, currently strengthening my Python foundation and building toward machine learning projects.
 
 - 🔭 Currently learning: Intermediate Python, NumPy, Pandas, and core Math for ML
 - 🎯 Goal: AI/ML Engineering & Research
